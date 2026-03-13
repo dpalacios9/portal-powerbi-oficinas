@@ -1,0 +1,20 @@
+http://localhost/mi_portal/index.php?status=success
+
+http://localhost/phpmyadmin/index.php?route=/sql&pos=0&db=portal_reportes&table=links_powerbi
+
+
+
+http://localhost/mi_portal/index.php?status=success
+
+
+
+
+Paso 2: Configuración de la Base de Datos
+Ahora crearemos el lugar donde se guardarán los nombres de las oficinas y los links de Power BI.
+
+Abre tu navegador y escribe: http://localhost/phpmyadmin/.
+
+Haz clic en Nueva (columna izquierda) y nombra la base de datos como portal_reportes.
+
+
+
